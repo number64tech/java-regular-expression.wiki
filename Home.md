@@ -309,49 +309,47 @@
 note: This switch is useful for 'dynamic and plain' pattern, if it (may) contains regex meta characters.  
 + `\Q` + PATTERN_TEXT + `\E`  
 
-    /** (?i) CASE_INSENSITIVE : Enables case-insensitive matching <br>  
+#### `(?i)` CASE_INSENSITIVE : Enables case-insensitive matching  
      * By default, case-insensitive matching assumes that only characters in the US-ASCII charset are being matched.<br>
      * Unicode-aware case-insensitive matching can be enabled by specifying the UNICODE_CASE flag in conjunction with this flag. <br>
      * Specifying this flag may impose a performance penalty.  */
-    public static final String EXP_MATCH_FLAG_I = "NU(?i)MBE(?-i)R64";
++ `NU(?i)MBE(?-i)R64`
 
-    /** (?d) UNIX_LINES : Unix lines mode. <br>
+#### `(?d)` UNIX_LINES : Unix lines mode.  
      * In this mode, only the <code>'\n'</code> line terminator is recognized in the behavior of ., ^, and $. */
-    public static final String EXP_MATCH_FLAG_D = "(?d)NUM$|num.(?-d)|ber$";
++ `(?d)NUM$|num.(?-d)|ber$`
 
-    /** (?m) MULTILINE : Enables multiline mode. <br>
+#### `(?m)` MULTILINE : Enables multiline mode.  
      * In multiline mode the expressions ^ and $ match just after or just before, respectively, a line terminator or
      * the end of the input sequence. <br>
      * By default these expressions only match at the beginning and the end of the entire input sequence. */
-    public static final String EXP_MATCH_FLAG_M = "(?m)BER$(?-m)|ber$";
++ `(?m)BER$(?-m)|ber$`
 
-    /** (?s) DOTALL : Enables dotall mode. <br>
+#### `(?s)` DOTALL : Enables dotall mode.  
      * In dotall mode, the expression . matches any character, including a line terminator. <br>
      * By default this expression does not match line terminators. */
-    public static final String EXP_MATCH_FLAG_S = "(?s)NUM.(?-s)|num.";
++ `(?s)NUM.(?-s)|num.`
 
-    /** (?u) UNICODE_CASE : Enables Unicode-aware case folding. <br>
+#### `(?u)` UNICODE_CASE : Enables Unicode-aware case folding.  
      * When this flag is specified then case-insensitive matching, when enabled by the CASE_INSENSITIVE flag, <br>
      * is done in a manner consistent with the Unicode Standard. <br>
      * By default, case-insensitive matching assumes that only characters in the US-ASCII charset are being matched. <br>
      * Specifying this flag may impose a performance penalty.  */
-    public static final String EXP_MATCH_FLAG_U = "(?ui)NUM|\u03a3(?-u)|\u0393";
++ `(?ui)NUM|\u03a3(?-u)|\u0393`
 
-    /** (?x) COMMENTS : Permits whitespace and comments in pattern. <br>
+#### `(?x)` COMMENTS : Permits whitespace and comments in pattern.  
      * In this mode, whitespace is ignored, and embedded comments starting with # are ignored until the end of a line. */
     public static final String EXP_MATCH_FLAG_X = "NUM(?x)BER 64 # comment |num(?-x)|NUM";
 
-    /** (?U) UNICODE_CHARACTER_CLASS : Enables the Unicode version of Predefined character classes and POSIX character classes. <br>
+#### `(?U)` UNICODE_CHARACTER_CLASS : Enables the Unicode version of Predefined character classes and POSIX character classes.  
      * When this flag is specified then the (US-ASCII only) Predefined character classes and POSIX character classes are <br>
      * in conformance with Unicode Technical Standard #18: Unicode Regular Expression Annex C: Compatibility Properties. <br>
      * The flag implies UNICODE_CASE, that is, it enables Unicode-aware case folding. <br>
      * Specifying this flag may impose a performance penalty. <br>Since : 1.7 <br>*/
-    public static final String EXP_MATCH_FLAG_UPPER_U = "(?U)";
++ `(?U)`
 
-    /** (?idmsux-idmsux:X) X, as a non-capturing group with the given flags i d m s u x on - off */
-    public static final String EXP_NON_CAPTURING_MATCH_FLAGS = "(?i:num)(?i)(ber)(?-i)(64)";
-
-
+#### `(?idmsux-idmsux:X)` X, as a non-capturing group with the given flags `i d m s u x on - off`  
++ `(?i:num)(?i)(ber)(?-i)(64)`
 
 ### *LookAround*  
 
