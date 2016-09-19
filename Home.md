@@ -1,26 +1,26 @@
 #Regex  
 
 ## expressions  
-### BoundaryMatchers  
-### CharacterClass  
-### Characters  
-### JavaCharacterClasses  
-### PosixCharacterClasses  
-### PredefinedCharacterClasses  
+### *BoundaryMatchers*  
+### *CharacterClass*  
+### *Characters*  
+### *JavaCharacterClasses*  
+### *PosixCharacterClasses*  
+### *PredefinedCharacterClasses*  
 
 ## matcher sample  
-### Extraction  
-### Replacement  
+### *Extraction*  
+### *Replacement*  
 
 ## quantifiers  
-### GreedyQuantifiers  
-### PossessiveQuantifiers  
-### ReluctantQuantifiers  
+### *GreedyQuantifiers*  
+### *PossessiveQuantifiers*  
+### *ReluctantQuantifiers*  
 
 ## special construct  
-### CapturingGroup  
-### InlineSwitch  
-### LookAround  
+### *CapturingGroup*  
+### *InlineSwitch*  
+### *LookAround*  
 
 #### `(?=X) X, via zero-width positive lookahead`  
 + `NUM(?=BER)`  
