@@ -2,16 +2,6 @@
 
 --  
 
-## expressions  
-### *BoundaryMatchers*  
-### *CharacterClass*  
-### *Characters*  
-### *JavaCharacterClasses*  
-### *PosixCharacterClasses*  
-### *PredefinedCharacterClasses*  
-
---  
-
 ## matcher sample  
 
 ### *Extraction*  
@@ -24,6 +14,9 @@
 
 ### *Replacement*  
 
+#### `find end of a sentence without two-space-chars`
++ `(?<!  )$`
+
 #### `TAB separated, check input`  
 + `[^\\p{Alnum}]`  
 
@@ -32,6 +25,16 @@
 
 #### `find insertion point from the end char`  
 + `(?<=\\p{Alnum})(?=(\\p{Alnum}{3})+$)`  
+
+--  
+
+## expressions  
+### *BoundaryMatchers*  
+### *CharacterClass*  
+### *Characters*  
+### *JavaCharacterClasses*  
+### *PosixCharacterClasses*  
+### *PredefinedCharacterClasses*  
 
 --  
 
