@@ -42,80 +42,80 @@
 
 ### *GreedyQuantifiers*  
 
-#### X? X, once or not at all  
+#### `X?` X, once or not at all  
 + `N?U?M?B?E?R?64`  
 
-#### X* X, zero or more times  
+#### `X*` X, zero or more times  
 + `NUMBER64*`  
 
-#### X+ X, one or more times  
+#### `X+` X, one or more times  
 + `NUMBER64+`  
 
-#### X+ X, one or more times  
+#### `X+` X, one or more times  
 + `\u8f5f+`  
 
-#### X{n} X, exactly n times  
+#### `X{n}` X, exactly n times  
 + `NUMBER64{2}`  
 
-#### X{n,} X, at least n times  
+#### `X{n,}` X, at least n times  
 + `NUMBER64{3,}`  
 
-#### X{n,m} X, at least n but not more than m times ... of 1  
+#### `X{n,m}` X, at least n but not more than m times ... of 1  
 + `NUMBER64{1,3}`  
 
-#### X{n,m} X, at least n but not more than m times ... of 2  
+#### `X{n,m}` X, at least n but not more than m times ... of 2  
 + `NUMBER6{0,2}4`  
 
 ### *PossessiveQuantifiers*  
 
-#### X?+ X, once or not at all  
+#### `X?+` X, once or not at all  
 + `[a-z]?+[a-z]?+[a-z]?+[a-z]{3}`  
 
-#### X?+ X, once or not at all  
+#### `X?+` X, once or not at all  
 + `[a-z]?+[a-z]?+[a-z]?+[0-9]{3}`  
 
-#### X*+ X, zero or more times  
+#### `X*+` X, zero or more times  
 + `[A-Z]*+BER`  
 
-#### X*+ X, zero or more times  
+#### `X*+` X, zero or more times  
 + `NUMBER[0-9]*+`  
 
-#### X++ X, one or more times  
+#### `X++` X, one or more times  
 + `NUMBER[0-9]++`  
 
-#### X{n}+ X, exactly n times  
+#### `X{n}+` X, exactly n times  
 + `[A-Z]{3}+BER`  
 
-#### X{n,}+ X, at least n times  
+#### `X{n,}+` X, at least n times  
 + `NU[A-Z]{3,}+64`  
 
-#### X{n,m}+ X, at least n but not more than m times  
+#### `X{n,m}+` X, at least n but not more than m times  
 + `NU[A-Z]{1,3}+[A-Z0-9]`  
 
-#### X{n,m}+ X, at least n but not more than m times  
+#### `X{n,m}+` X, at least n but not more than m times  
 + `NU[A-Z]{0,2}+[A-Z0-9]`  
 
 ### *ReluctantQuantifiers*  
 
-#### X?? X, once or not at all  
+#### `X??` X, once or not at all  
 + `[a-z]??[a-z]??[a-z]??[a-z]{3}`  
 
-#### X*? X, zero or more times  
+#### `X*?` X, zero or more times  
 + `[A-Z]*?[0-9][0-9]`  
 
-#### X+? X, one or more times  
+#### `X+?` X, one or more times  
 + `[A-Z]+?[A-Z][A-Z]`  
 
-#### X{n}? X, exactly n times  
+#### `X{n}?` X, exactly n times  
 + `[A-Z]{6}?64`  
 
-#### X{n,}? X, at least n times  
+#### `X{n,}?` X, at least n times  
 + `NU[A-Z]{3,}?64`  
 
-#### X{n,m}? X, at least n but not more than m times  
+#### `X{n,m}?` X, at least n but not more than m times  
 + `NU[A-Z]{1,3}?64`  
 
-#### X{n,m}? X, at least n but not more than m times  
+#### `X{n,m}?` X, at least n but not more than m times  
 + `NU[A-Z]{0,2}?64`  
 
 --  
