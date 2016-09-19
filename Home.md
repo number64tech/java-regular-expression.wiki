@@ -309,46 +309,43 @@ note: This switch is useful for 'dynamic and plain' pattern, if it (may) contain
 + `\Q` + PATTERN_TEXT + `\E`  
 
 #### `(?i)` CASE_INSENSITIVE : Enables case-insensitive matching  
-     * By default, case-insensitive matching assumes that only characters in the US-ASCII charset are being matched.<br>
-     * Unicode-aware case-insensitive matching can be enabled by specifying the UNICODE_CASE flag in conjunction with this flag. <br>
-     * Specifying this flag may impose a performance penalty.  */
-+ `NU(?i)MBE(?-i)R64`
+By default, case-insensitive matching assumes that only characters in the US-ASCII charset are being matched.  
+Unicode-aware case-insensitive matching can be enabled by specifying the UNICODE_CASE flag in conjunction with this flag.  
+Specifying this flag may impose a performance penalty.  
++ `NU(?i)MBE(?-i)R64`  
 
 #### `(?d)` UNIX_LINES : Unix lines mode.  
-     * In this mode, only the <code>'\n'</code> line terminator is recognized in the behavior of ., ^, and $. */
-+ `(?d)NUM$|num.(?-d)|ber$`
+In this mode, only the `\n` line terminator is recognized in the behavior of `.`, `^`, and `$`.  
++ `(?d)NUM$|num.(?-d)|ber$`  
 
 #### `(?m)` MULTILINE : Enables multiline mode.  
-     * In multiline mode the expressions ^ and $ match just after or just before, respectively, a line terminator or
-     * the end of the input sequence. <br>
-     * By default these expressions only match at the beginning and the end of the entire input sequence. */
-+ `(?m)BER$(?-m)|ber$`
+In multiline mode the expressions ^ and $ match just after or just before, respectively, a line terminator or the end of the input sequence.  
+By default these expressions only match at the beginning and the end of the entire input sequence.  
++ `(?m)BER$(?-m)|ber$`  
 
 #### `(?s)` DOTALL : Enables dotall mode.  
-     * In dotall mode, the expression . matches any character, including a line terminator. <br>
-     * By default this expression does not match line terminators. */
-+ `(?s)NUM.(?-s)|num.`
+In dotall mode, the expression . matches any character, including a line terminator.  
+By default this expression does not match line terminators.  
++ `(?s)NUM.(?-s)|num.`  
 
 #### `(?u)` UNICODE_CASE : Enables Unicode-aware case folding.  
-     * When this flag is specified then case-insensitive matching, when enabled by the CASE_INSENSITIVE flag, <br>
-     * is done in a manner consistent with the Unicode Standard. <br>
-     * By default, case-insensitive matching assumes that only characters in the US-ASCII charset are being matched. <br>
-     * Specifying this flag may impose a performance penalty.  */
-+ `(?ui)NUM|\u03a3(?-u)|\u0393`
+When this flag is specified then case-insensitive matching, when enabled by the CASE_INSENSITIVE flag, is done in a manner consistent with the Unicode Standard.  
+By default, case-insensitive matching assumes that only characters in the US-ASCII charset are being matched.  
+Specifying this flag may impose a performance penalty.   
++ `(?ui)NUM|\u03a3(?-u)|\u0393`  
 
 #### `(?x)` COMMENTS : Permits whitespace and comments in pattern.  
-     * In this mode, whitespace is ignored, and embedded comments starting with # are ignored until the end of a line. */
-    public static final String EXP_MATCH_FLAG_X = "NUM(?x)BER 64 # comment |num(?-x)|NUM";
+In this mode, whitespace is ignored, and embedded comments starting with # are ignored until the end of a line.  
++ `NUM(?x)BER 64 # comment |num(?-x)|NUM`  
 
 #### `(?U)` UNICODE_CHARACTER_CLASS : Enables the Unicode version of Predefined character classes and POSIX character classes.  
-     * When this flag is specified then the (US-ASCII only) Predefined character classes and POSIX character classes are <br>
-     * in conformance with Unicode Technical Standard #18: Unicode Regular Expression Annex C: Compatibility Properties. <br>
-     * The flag implies UNICODE_CASE, that is, it enables Unicode-aware case folding. <br>
-     * Specifying this flag may impose a performance penalty. <br>Since : 1.7 <br>*/
-+ `(?U)`
+When this flag is specified then the (US-ASCII only) Predefined character classes and POSIX character classes are in conformance with Unicode Technical Standard #18: Unicode Regular Expression Annex C: Compatibility Properties.  
+The flag implies UNICODE_CASE, that is, it enables Unicode-aware case folding.  
+Specifying this flag may impose a performance penalty. Since : `1.7`  
++ `(?U)`  
 
 #### `(?idmsux-idmsux:X)` X, as a non-capturing group with the given flags `i d m s u x on - off`  
-+ `(?i:num)(?i)(ber)(?-i)(64)`
++ `(?i:num)(?i)(ber)(?-i)(64)`  
 
 ### *LookAround*  
 
