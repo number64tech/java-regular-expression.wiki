@@ -16,22 +16,22 @@
 
 ### *Extraction*  
 
-#### `repetition`
-+ `\\w+`
+#### `repetition`  
++ `\\w+`  
 
-#### `scheme & domain from URL (reinventing the wheel).`
-+ `?<scheme>http[s]?|ftp|ws[s])://(?<domain>[\\p{ASCII}&&[^./:]]+(\\.[\\p{ASCII}&&[^./:]]+)+)(:(?<port>\\d+))?`
+#### `scheme & domain from URL (reinventing the wheel).`  
++ `?<scheme>http[s]?|ftp|ws[s])://(?<domain>[\\p{ASCII}&&[^./:]]+(\\.[\\p{ASCII}&&[^./:]]+)+)(:(?<port>\\d+))?`  
 
 ### *Replacement*  
 
 #### `TAB separated, check input`  
-+ `[^\\p{Alnum}]`
++ `[^\\p{Alnum}]`  
 
 #### `find insertion point from the first char`  
-+ `(?<=^(\\p{Alnum}{3})+)(?=\\p{Alnum})`
++ `(?<=^(\\p{Alnum}{3})+)(?=\\p{Alnum})`  
 
 #### `find insertion point from the end char`  
-+ `(?<=\\p{Alnum})(?=(\\p{Alnum}{3})+$)`
++ `(?<=\\p{Alnum})(?=(\\p{Alnum}{3})+$)`  
 
 --  
 
@@ -65,55 +65,55 @@
 
 ### *PossessiveQuantifiers*  
 
-#### `X?+ X, once or not at all`
-+ `[a-z]?+[a-z]?+[a-z]?+[a-z]{3}`
+#### `X?+ X, once or not at all`  
++ `[a-z]?+[a-z]?+[a-z]?+[a-z]{3}`  
 
-#### `X?+ X, once or not at all`
-+ `[a-z]?+[a-z]?+[a-z]?+[0-9]{3}`
+#### `X?+ X, once or not at all`  
++ `[a-z]?+[a-z]?+[a-z]?+[0-9]{3}`  
 
-#### `X*+ X, zero or more times`
-+ `[A-Z]*+BER`
+#### `X*+ X, zero or more times`  
++ `[A-Z]*+BER`  
 
-#### `X*+ X, zero or more times`
-+ `NUMBER[0-9]*+`
+#### `X*+ X, zero or more times`  
++ `NUMBER[0-9]*+`  
 
-#### `X++ X, one or more times`
-+ `NUMBER[0-9]++`
+#### `X++ X, one or more times`  
++ `NUMBER[0-9]++`  
 
-#### `X{n}+ X, exactly n times`
-+ `[A-Z]{3}+BER`
+#### `X{n}+ X, exactly n times`  
++ `[A-Z]{3}+BER`  
 
-#### `X{n,}+ X, at least n times`
-+ `NU[A-Z]{3,}+64`
+#### `X{n,}+ X, at least n times`  
++ `NU[A-Z]{3,}+64`  
 
-#### `X{n,m}+ X, at least n but not more than m times`
-+ `NU[A-Z]{1,3}+[A-Z0-9]`
+#### `X{n,m}+ X, at least n but not more than m times`  
++ `NU[A-Z]{1,3}+[A-Z0-9]`  
 
-#### `X{n,m}+ X, at least n but not more than m times`
-+ `NU[A-Z]{0,2}+[A-Z0-9]`
+#### `X{n,m}+ X, at least n but not more than m times`  
++ `NU[A-Z]{0,2}+[A-Z0-9]`  
 
 ### *ReluctantQuantifiers*  
 
-#### `X?? X, once or not at all`
-+ `[a-z]??[a-z]??[a-z]??[a-z]{3}`
+#### `X?? X, once or not at all`  
++ `[a-z]??[a-z]??[a-z]??[a-z]{3}`  
 
-#### `X*? X, zero or more times`
-+ `[A-Z]*?[0-9][0-9]`
+#### `X*? X, zero or more times`  
++ `[A-Z]*?[0-9][0-9]`  
 
-#### `X+? X, one or more times`
-+ `[A-Z]+?[A-Z][A-Z]`
+#### `X+? X, one or more times`  
++ `[A-Z]+?[A-Z][A-Z]`  
 
-#### `X{n}? X, exactly n times`
-+ `[A-Z]{6}?64`
+#### `X{n}? X, exactly n times`  
++ `[A-Z]{6}?64`  
 
-#### `X{n,}? X, at least n times`
-+ `NU[A-Z]{3,}?64`
+#### `X{n,}? X, at least n times`  
++ `NU[A-Z]{3,}?64`  
 
-#### `X{n,m}? X, at least n but not more than m times`
-+ `NU[A-Z]{1,3}?64`
+#### `X{n,m}? X, at least n but not more than m times`  
++ `NU[A-Z]{1,3}?64`  
 
-#### `X{n,m}? X, at least n but not more than m times`
-+ `NU[A-Z]{0,2}?64`
+#### `X{n,m}? X, at least n but not more than m times`  
++ `NU[A-Z]{0,2}?64`  
 
 --  
 ## special construct  
