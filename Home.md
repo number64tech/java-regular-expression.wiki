@@ -1,6 +1,4 @@
-#Regex  
-
---  
+----  
 
 ## matcher sample  
 
@@ -14,7 +12,7 @@
 + `(?<!  )$`  
 
 
---  
+----  
 
 ## expressions  
 
@@ -198,7 +196,7 @@
 #### `\W` A non-word character: `[^\w]`  
 + `\W`  
 
---  
+----  
 
 ## quantifiers  
 
@@ -280,8 +278,10 @@
 #### `X{n,m}?` X, at least n but not more than m times  
 + `NU[A-Z]{0,2}?64`  
 
---  
+----  
+  
 ## special construct  
+
 ### *CapturingGroup*  
 
 #### `(?X)` X, as a named-capturing group  
